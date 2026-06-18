@@ -5,7 +5,7 @@
    </div>
      
 <p align="center">
- <a href="https://vhsluvb.atabook.org"> ata </a> ,  <a href="[/](https://vhsluvb.straw.page/)"> straw </a> 
+ <a href="https://vhsluvb.atabook.org"> ata </a> ,  <a href="https://vhsluvb.straw.page"> straw </a> 
   </div>
  <p align="center"> $\color{#00000}{\textsf{ sign atta and come and interact with me!! :D }}$ </p>
 
